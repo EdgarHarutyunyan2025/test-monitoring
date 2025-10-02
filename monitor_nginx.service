@@ -1,0 +1,11 @@
+[Unit]
+Description=Monitor for nginx process
+After=network.target
+
+[Service]
+ExecStart=Path your script  # /usr/local/bin/monitor_nginx.sh
+Restart=always
+User=root
+
+[Install]
+WantedBy=multi-user.targe
